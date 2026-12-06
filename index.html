@@ -1,57 +1,63 @@
 <!doctype html>
-<html lang="et">
+<html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#172554">
-<title>8.B tunniplaan</title>
+<title>Расписание 8.B</title>
 <style>
-:root{color-scheme:light;--ink:#172554;--muted:#64748b;--line:#e2e8f0;--paper:#f5f7fb;--accent:#2563eb}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#172033}
-header{background:linear-gradient(135deg,#172554,#1d4ed8);color:white;padding:30px 18px 26px;text-align:center}
-header .tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.8}h1{margin:7px 0 4px;font-size:clamp(28px,6vw,42px)}header p{margin:0;color:#dbeafe}
-main{max-width:920px;margin:22px auto;padding:0 14px 36px}
-.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
-.day{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 4px 16px #0f172a0a}
-.day h2{margin:0;padding:14px 16px;background:#eff6ff;color:#1e40af;font-size:18px}
-.lesson{display:grid;grid-template-columns:92px 42px 1fr;align-items:center;gap:8px;padding:12px 14px;border-top:1px solid #f1f5f9}
-.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}
-.num{width:28px;height:28px;border-radius:9px;background:#eff6ff;color:#1d4ed8;display:grid;place-items:center;font-size:13px;font-weight:700}
-.subject{font-weight:600;font-size:15px}.note{text-align:center;color:var(--muted);font-size:12px;margin:20px 0 0}
-@media(max-width:360px){.lesson{grid-template-columns:78px 32px 1fr;gap:6px;padding:11px 10px}.subject{font-size:14px}}
+:root{color-scheme:light;--ink:#172554;--muted:#64748b;--line:#e2e8f0;--paper:#f4f7fc;--blue:#2563eb;--pale:#eff6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033}
+header{background:linear-gradient(135deg,#172554,#1d4ed8);color:#fff;padding:30px 18px 26px;text-align:center}
+.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}h1{margin:7px 0 4px;font-size:clamp(28px,6vw,42px)}header p{margin:0;color:#dbeafe}
+main{max-width:980px;margin:22px auto;padding:0 14px 36px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.day{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden;box-shadow:0 5px 18px #0f172a0a}
+.day h2{margin:0;padding:14px 16px;background:var(--pale);color:#1e40af;font-size:18px}
+.lesson{display:grid;grid-template-columns:105px 42px minmax(0,1fr);align-items:center;gap:8px;padding:12px 14px;border-top:1px solid #f1f5f9}
+.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;white-space:nowrap}
+.num{width:30px;height:28px;border-radius:9px;background:var(--pale);color:#1d4ed8;display:grid;place-items:center;font-size:12px;font-weight:700}
+.subject{font-weight:650;font-size:15px}.translation{display:block;color:var(--muted);font-size:12px;font-weight:400;margin-top:2px}
+.breaks{margin-top:16px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.breaks h2{margin:0 0 10px;font-size:16px;color:var(--ink)}.break-list{display:flex;flex-wrap:wrap;gap:8px}
+.break-list span{background:#f1f5f9;border-radius:9px;padding:8px 10px;font-size:13px;color:#475569;font-variant-numeric:tabular-nums}
+.note{text-align:center;color:var(--muted);font-size:12px;margin:18px 0 0}
+@media(max-width:380px){.lesson{grid-template-columns:94px 34px minmax(0,1fr);gap:6px;padding:11px 9px}.subject{font-size:14px}.time{font-size:12px}}
 </style>
 </head>
 <body>
-<header><div class="tag">Koolipäevad · esmaspäev–reede</div><h1>8.B tunniplaan</h1><p>Meie nädalane tunniplaan</p></header>
+<header><div class="tag">Понедельник — пятница</div><h1>Расписание 8.B</h1><p>Недельное расписание уроков</p></header>
 <main><section class="days">
-<article class="day"><h2>Esmaspäev</h2>
-<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Füüsika</span></div>
-<div class="lesson"><span class="time">10:50–12:10</span><span class="num">3–4</span><span class="subject">Keemia</span></div>
-<div class="lesson"><span class="time">12:40–13:25</span><span class="num">5–6</span><span class="subject">Matemaatika</span></div>
-<div class="lesson"><span class="time">13:40–15:00</span><span class="num">7</span><span class="subject">Joonistamine</span></div>
+<article class="day"><h2>Понедельник · Esmaspäev</h2>
+<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Füüsika<span class="translation">Физика</span></span></div>
+<div class="lesson"><span class="time">10:50–12:10</span><span class="num">3–4</span><span class="subject">Keemia<span class="translation">Химия</span></span></div>
+<div class="lesson"><span class="time">12:40–13:25</span><span class="num">5</span><span class="subject">Matemaatika<span class="translation">Математика</span></span></div>
+<div class="lesson"><span class="time">13:40–15:00</span><span class="num">6–7</span><span class="subject">Kunst<span class="translation">Искусство</span></span></div>
 </article>
-<article class="day"><h2>Teisipäev</h2>
-<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Geograafia</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">3</span><span class="subject">Muusika</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">4–5</span><span class="subject">Tehnoloogia</span></div>
-<div class="lesson"><span class="time">13:40–15:00</span><span class="num">6–7</span><span class="subject">Kehaline kasvatus</span></div>
+<article class="day"><h2>Вторник · Teisipäev</h2>
+<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Geograafia<span class="translation">География</span></span></div>
+<div class="lesson"><span class="time">10:50–11:35</span><span class="num">3</span><span class="subject">Muusika<span class="translation">Музыка</span></span></div>
+<div class="lesson"><span class="time">11:55–13:25</span><span class="num">4–5</span><span class="subject">Tehnoloogia<span class="translation">Технология</span></span></div>
+<div class="lesson"><span class="time">13:40–15:00</span><span class="num">6–7</span><span class="subject">Kehaline kasvatus<span class="translation">Физкультура</span></span></div>
 </article>
-<article class="day"><h2>Kolmapäev</h2>
-<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Eesti keel</span></div>
-<div class="lesson"><span class="time">10:50–12:10</span><span class="num">3–4</span><span class="subject">Matemaatika</span></div>
-<div class="lesson"><span class="time">12:40–13:40</span><span class="num">5–6</span><span class="subject">Ajalugu</span></div>
+<article class="day"><h2>Среда · Kolmapäev</h2>
+<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Eesti keel<span class="translation">Эстонский язык</span></span></div>
+<div class="lesson"><span class="time">10:50–12:10</span><span class="num">3–4</span><span class="subject">Matemaatika<span class="translation">Математика</span></span></div>
+<div class="lesson"><span class="time">12:40–13:25</span><span class="num">5</span><span class="subject">Ajalugu<span class="translation">История</span></span></div>
 </article>
-<article class="day"><h2>Neljapäev</h2>
-<div class="lesson"><span class="time">—</span><span class="num">1–2</span><span class="subject">Inglise keel</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">3–4</span><span class="subject">Bioloogia</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">5</span><span class="subject">Eesti keel</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">6</span><span class="subject">Inimeseõpetus</span></div>
+<article class="day"><h2>Четверг · Neljapäev</h2>
+<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Inglise keel<span class="translation">Английский язык</span></span></div>
+<div class="lesson"><span class="time">10:50–12:10</span><span class="num">3–4</span><span class="subject">Bioloogia<span class="translation">Биология</span></span></div>
+<div class="lesson"><span class="time">12:40–13:25</span><span class="num">5</span><span class="subject">Eesti keel<span class="translation">Эстонский язык</span></span></div>
+<div class="lesson"><span class="time">13:40–14:25</span><span class="num">6</span><span class="subject">Inimeseõpetus<span class="translation">Человековедение</span></span></div>
 </article>
-<article class="day"><h2>Reede</h2>
-<div class="lesson"><span class="time">—</span><span class="num">1–2</span><span class="subject">Eesti keel</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">3–4</span><span class="subject">Vene kirjandus</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">5</span><span class="subject">Vene keel</span></div>
-<div class="lesson"><span class="time">—</span><span class="num">6</span><span class="subject">Inglise keel</span></div>
+<article class="day"><h2>Пятница · Reede</h2>
+<div class="lesson"><span class="time">09:00–10:20</span><span class="num">1–2</span><span class="subject">Eesti keel<span class="translation">Эстонский язык</span></span></div>
+<div class="lesson"><span class="time">10:50–12:10</span><span class="num">3–4</span><span class="subject">Vene kirjandus<span class="translation">Русская литература</span></span></div>
+<div class="lesson"><span class="time">12:40–13:25</span><span class="num">5</span><span class="subject">Vene keel<span class="translation">Русский язык</span></span></div>
+<div class="lesson"><span class="time">13:40–14:25</span><span class="num">6</span><span class="subject">Inglise keel<span class="translation">Английский язык</span></span></div>
 </article>
-</section><p class="note">— Tunni kellaaeg pole veel märgitud.</p></main>
+</section>
+<section class="breaks"><h2>Перемены</h2><div class="break-list"><span>10:20–10:50</span><span>12:10–12:40</span><span>13:25–13:40</span></div></section>
+<p class="note">Расписание 8.B · Время указано по согласованному образцу</p></main>
 </body></html>
