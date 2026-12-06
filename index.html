@@ -11,22 +11,23 @@
 <title>Расписание 8.B</title>
 <style>
 :root{color-scheme:light;--ink:#172554;--muted:#64748b;--line:#e2e8f0;--paper:#f4f7fc;--pale:#eff6ff}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033}
-header{background:linear-gradient(135deg,#172554,#1d4ed8);color:#fff;padding:12px 10px 10px;text-align:center}
-.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}h1{margin:7px 0 4px;font-size:clamp(28px,6vw,42px)}header p{margin:0;color:#dbeafe}
-main{max-width:980px;margin:8px auto;padding:0 7px 8px}
-.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.day{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 2px 7px #0f172a08}
-.day h2{margin:0;padding:6px 7px;background:var(--pale);color:#1e40af;font-size:12px}
-.lesson{display:grid;grid-template-columns:68px 25px minmax(0,1fr);align-items:center;gap:3px;padding:5px 5px;border-top:1px solid #f1f5f9}
-.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:9px;white-space:nowrap}
-.num{width:22px;height:21px;border-radius:6px;background:var(--pale);color:#1d4ed8;display:grid;place-items:center;font-size:9px;font-weight:700}
-.subject{font-weight:650;font-size:10px;line-height:1.15;overflow-wrap:anywhere}.translation{display:block;color:var(--muted);font-size:8px;font-weight:400;margin-top:1px;line-height:1.1}
-.breaks{margin-top:16px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px}
-.breaks h2{margin:0 0 10px;font-size:16px;color:var(--ink)}.break-list{display:flex;flex-wrap:wrap;gap:8px}
-.break-list span{background:#f1f5f9;border-radius:9px;padding:8px 10px;font-size:13px;color:#475569;font-variant-numeric:tabular-nums}
-.note{text-align:center;color:var(--muted);font-size:12px;margin:18px 0 0}
-@media(max-width:340px){.lesson{grid-template-columns:62px 22px minmax(0,1fr);gap:2px;padding:4px 3px}.time{font-size:8px}.subject{font-size:9px}.translation{font-size:7px}}.subject{font-size:14px}.time{font-size:12px}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#172033}
+header{background:linear-gradient(135deg,#172554,#1d4ed8);color:#fff;padding:5px 8px;text-align:center}
+.tag{font-size:8px;letter-spacing:.1em;text-transform:uppercase;opacity:.8}
+h1{margin:2px 0;font-size:20px;line-height:1.15}
+header p{margin:0;color:#dbeafe;font-size:9px}
+main{max-width:980px;margin:5px auto;padding:0 5px 5px}
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.day{background:#fff;border:1px solid var(--line);border-radius:7px;overflow:hidden;box-shadow:0 1px 3px #0f172a08;min-width:0}
+.day h2{margin:0;padding:4px 5px;background:var(--pale);color:#1e40af;font-size:10px;line-height:1.2}
+.lesson{display:grid;grid-template-columns:57px 20px minmax(0,1fr);align-items:center;gap:2px;padding:3px 3px;border-top:1px solid #f1f5f9;min-height:25px}
+.time{font-variant-numeric:tabular-nums;color:var(--muted);font-size:8px;white-space:nowrap}
+.num{width:19px;height:18px;border-radius:4px;background:var(--pale);color:#1d4ed8;display:grid;place-items:center;font-size:8px;font-weight:700}
+.subject{font-weight:650;font-size:9px;line-height:1.05;overflow-wrap:anywhere}
+.translation{display:block;color:var(--muted);font-size:7px;font-weight:400;margin-top:1px;line-height:1.05}
+@media(min-width:650px){.days{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.day h2{font-size:12px}.lesson{grid-template-columns:68px 24px minmax(0,1fr);padding:5px;min-height:30px}.time{font-size:9px}.num{width:22px;height:20px;font-size:9px}.subject{font-size:11px}.translation{font-size:8px}}
+@media(max-width:350px){.lesson{grid-template-columns:52px 18px minmax(0,1fr);gap:1px;padding:2px}.time{font-size:7px}.num{width:17px;height:16px;font-size:7px}.subject{font-size:8px}.translation{font-size:6px}.day h2{font-size:9px}}
 </style>
 </head>
 <body>
